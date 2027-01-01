@@ -1,0 +1,30 @@
+Leave out the source maps and the Copilot runtime. Only the agent host process uses
+the runtime, and patch 01 stops that process.
+
+diff --git a/build/gulpfile.vscode.ts b/build/gulpfile.vscode.ts
+index 711c873..43b06b6 100644
+--- a/build/gulpfile.vscode.ts
++++ b/build/gulpfile.vscode.ts
+@@ -61,7 +61,7 @@ function getLockedPackageVersion(packageName: string): string {
+ const sourceMappingURLBase = `https://main.vscode-cdn.net/sourcemaps/${commit}`;
+ const isCI = !!process.env['CI'] || !!process.env['BUILD_ARTIFACTSTAGINGDIRECTORY'] || !!process.env['GITHUB_WORKSPACE'];
+ const useCdnSourceMapsForPackagingTasks = isCI;
+-const stripSourceMapsInPackagingTasks = isCI;
++const stripSourceMapsInPackagingTasks = true;
+ 
+ const coreCIOutBuildTask = task.series(
+ 	checkApiProposalNamesTask,
+diff --git a/build/lib/copilot.ts b/build/lib/copilot.ts
+index 06cee44..8b1e27e 100644
+--- a/build/lib/copilot.ts
++++ b/build/lib/copilot.ts
+@@ -184,6 +184,9 @@ export function getCopilotExcludeFilter(platform: string, arch: string): string[
+ 		'**',
+ 		...copilotPlatforms.map(p => `!**/node_modules/@github/copilot-${p}/**`),
+ 		...nonTargetPlatforms.map(p => `!**/node_modules/@microsoft/copilot-sdk-${p}/**`),
++		// Lyra: none of Copilot. The licence of @vscode/copilot-api does not allow passing it on.
++		'!**/node_modules/@microsoft/copilot-sdk*/**',
++		'!**/node_modules/@vscode/copilot-api/**',
+ 	];
+ }
+ 

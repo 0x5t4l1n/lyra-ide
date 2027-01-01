@@ -1,0 +1,73 @@
+Use Open VSX, and remove the issue reporter, voice and Copilot account addresses.
+
+diff --git a/product.json b/product.json
+index a7fbfc2..86d7917 100644
+--- a/product.json
++++ b/product.json
+@@ -31,12 +31,19 @@
+ 	"linuxDesktopName": "com.visualstudio.CodeOSS",
+ 	"linuxIconName": "code-oss",
+ 	"licenseFileName": "LICENSE.txt",
+-	"reportIssueUrl": "https://github.com/microsoft/vscode/issues/new",
+ 	"nodejsArtifactFeed": "",
+ 	"electronArtifactFeed": "",
+ 	"urlProtocol": "code-oss",
+ 	"agentsTelemetryAppName": "agents",
+ 	"webviewContentExternalBaseUrlTemplate": "https://{{uuid}}.vscode-cdn.net/insider/ef65ac1ba57f57f2a3961bfe94aa20481caca4c6/out/vs/workbench/contrib/webview/browser/pre/",
++	"extensionsGallery": {
++		"serviceUrl": "https://open-vsx.org/vscode/gallery",
++		"itemUrl": "https://open-vsx.org/vscode/item",
++		"resourceUrlTemplate": "https://open-vsx.org/vscode/unpkg/{publisher}/{name}/{version}/{path}",
++		"extensionUrlTemplate": "https://open-vsx.org/vscode/gallery/{publisher}/{name}/latest",
++		"controlUrl": "",
++		"nlsBaseUrl": ""
++	},
+ 	"builtInExtensions": [
+ 		{
+ 			"name": "ms-vscode.js-debug-companion",
+@@ -139,7 +146,7 @@
+ 				"read:user"
+ 			]
+ 		],
+-		"entitlementUrl": "https://api.github.com/copilot_internal/user",
++		"entitlementUrl": "",
+ 		"entitlementSignupLimitedUrl": "https://api.github.com/copilot_internal/subscribe_limited_user",
+ 		"chatQuotaExceededContext": "github.copilot.chat.quotaExceeded",
+ 		"completionsQuotaExceededContext": "github.copilot.completions.quotaExceeded",
+@@ -151,21 +158,10 @@
+ 		"completionsAdvancedSetting": "github.copilot.advanced",
+ 		"completionsEnablementSetting": "github.copilot.enable",
+ 		"nextEditSuggestionsSetting": "github.copilot.nextEditSuggestions.enabled",
+-		"tokenEntitlementUrl": "https://api.github.com/copilot_internal/v2/token",
+-		"mcpRegistryDataUrl": "https://api.github.com/copilot/mcp_registry",
++		"tokenEntitlementUrl": "",
++		"mcpRegistryDataUrl": "",
+ 		"mcpConnectorsUrl": "https://api.github.com/copilot-connectors/api/v1",
+-		"managedSettingsUrl": "https://api.github.com/copilot_internal/managed_settings"
+-	},
+-	"trustedExtensionAuthAccess": {
+-		"github": [
+-			"GitHub.copilot-chat"
+-		],
+-		"github-enterprise": [
+-			"GitHub.copilot-chat"
+-		],
+-		"microsoft": [
+-			"vscode.github-authentication"
+-		]
++		"managedSettingsUrl": ""
+ 	},
+ 	"onboardingKeymaps": [
+ 		{
+@@ -242,9 +238,6 @@
+ 			"type": "light"
+ 		}
+ 	],
+-	"builtInExtensionsEnabledWithAutoUpdates": [
+-		"GitHub.copilot-chat"
+-	],
+-	"sessionsWindowAllowedExtensions": [],
+-	"voiceWsUrl": "wss://falcon-caas.mai.microsoft.com/voice-code/api/v1/realtime/voice"
++	"builtInExtensionsEnabledWithAutoUpdates": [],
++	"sessionsWindowAllowedExtensions": []
+ }

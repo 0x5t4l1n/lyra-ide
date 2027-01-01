@@ -1,0 +1,9 @@
+# Downloaded or built
+/vscode*/
+/node*/
+/builds/
+/build-logs/
+/dist/
+/VSCode-linux-x64/
+__pycache__/
+*.log

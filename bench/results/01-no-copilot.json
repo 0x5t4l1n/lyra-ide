@@ -1,0 +1,445 @@
+{
+ "label": "01-no-copilot",
+ "app": "01-no-copilot",
+ "with_extension": null,
+ "median": {
+  "start_ms": 655,
+  "pss_mb": 932.8,
+  "idle_cpu_percent_of_one_core": 2.8,
+  "process_count": 15
+ },
+ "min": {
+  "start_ms": 642,
+  "pss_mb": 916.1,
+  "idle_cpu_percent_of_one_core": 2.53,
+  "process_count": 15
+ },
+ "max": {
+  "start_ms": 673,
+  "pss_mb": 939.1,
+  "idle_cpu_percent_of_one_core": 2.97,
+  "process_count": 15
+ },
+ "runs": [
+  {
+   "start_ms": 651,
+   "start_kind": "standard_start",
+   "pss_mb": 939.1,
+   "idle_cpu_percent_of_one_core": 2.8,
+   "process_count": 15,
+   "processes": [
+    {
+     "pid": 113687,
+     "pss_mb": 88.8,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=ba"
+    },
+    {
+     "pid": 113692,
+     "pss_mb": 8.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 113693,
+     "pss_mb": 6.9,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote"
+    },
+    {
+     "pid": 113695,
+     "pss_mb": 4.1,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote"
+    },
+    {
+     "pid": 113710,
+     "pss_mb": 1.6,
+     "cmd": "<path>/builds/01-no-copilot/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=<work>/data/Crashpad --annotation=_companyName=Micro"
+    },
+    {
+     "pid": 113729,
+     "pss_mb": 69.0,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=113710 --enable-crash-reporter=98cd0eaa-e4eb-445a-8"
+    },
+    {
+     "pid": 113731,
+     "pss_mb": 17.5,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-han"
+    },
+    {
+     "pid": 113775,
+     "pss_mb": 260.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=renderer --crashpad-handler-pid=113710 --enable-crash-reporter=98cd0eaa-e4eb-445a-8d9b-2192326e5b6e,no_channel --user-data-dir=<work>/da"
+    },
+    {
+     "pid": 113818,
+     "pss_mb": 77.6,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=i"
+    },
+    {
+     "pid": 113819,
+     "pss_mb": 43.0,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-p"
+    },
+    {
+     "pid": 113828,
+     "pss_mb": 38.8,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-p"
+    },
+    {
+     "pid": 113890,
+     "pss_mb": 106.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --max-old-space-size=3072 <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partial"
+    },
+    {
+     "pid": 113892,
+     "pss_mb": 139.9,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --max-old-space-size=3072 <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProject"
+    },
+    {
+     "pid": 113910,
+     "pss_mb": 47.3,
+     "cmd": "<path>/builds/01-no-copilot/code-oss <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /tmp/lyra"
+    },
+    {
+     "pid": 114002,
+     "pss_mb": 28.5,
+     "cmd": "<path>/builds/01-no-copilot/code-oss <path>/builds/01-no-copilot/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=11"
+    }
+   ]
+  },
+  {
+   "start_ms": 642,
+   "start_kind": "standard_start",
+   "pss_mb": 933.6,
+   "idle_cpu_percent_of_one_core": 2.8,
+   "process_count": 15,
+   "processes": [
+    {
+     "pid": 114631,
+     "pss_mb": 88.9,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=ba"
+    },
+    {
+     "pid": 114636,
+     "pss_mb": 8.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 114637,
+     "pss_mb": 6.9,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote"
+    },
+    {
+     "pid": 114639,
+     "pss_mb": 4.1,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote"
+    },
+    {
+     "pid": 114654,
+     "pss_mb": 1.6,
+     "cmd": "<path>/builds/01-no-copilot/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=<work>/data/Crashpad --annotation=_companyName=Micro"
+    },
+    {
+     "pid": 114673,
+     "pss_mb": 66.6,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=114654 --enable-crash-reporter=98cd0eaa-e4eb-445a-8"
+    },
+    {
+     "pid": 114675,
+     "pss_mb": 18.3,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-han"
+    },
+    {
+     "pid": 114719,
+     "pss_mb": 259.1,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=renderer --crashpad-handler-pid=114654 --enable-crash-reporter=98cd0eaa-e4eb-445a-8d9b-2192326e5b6e,no_channel --user-data-dir=<work>/da"
+    },
+    {
+     "pid": 114762,
+     "pss_mb": 79.1,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=i"
+    },
+    {
+     "pid": 114771,
+     "pss_mb": 43.2,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-p"
+    },
+    {
+     "pid": 114772,
+     "pss_mb": 38.4,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-p"
+    },
+    {
+     "pid": 114829,
+     "pss_mb": 104.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --max-old-space-size=3072 <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partial"
+    },
+    {
+     "pid": 114830,
+     "pss_mb": 136.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --max-old-space-size=3072 <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProject"
+    },
+    {
+     "pid": 114848,
+     "pss_mb": 47.1,
+     "cmd": "<path>/builds/01-no-copilot/code-oss <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /tmp/lyra"
+    },
+    {
+     "pid": 114913,
+     "pss_mb": 30.2,
+     "cmd": "<path>/builds/01-no-copilot/code-oss <path>/builds/01-no-copilot/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=11"
+    }
+   ]
+  },
+  {
+   "start_ms": 663,
+   "start_kind": "standard_start",
+   "pss_mb": 932.8,
+   "idle_cpu_percent_of_one_core": 2.57,
+   "process_count": 15,
+   "processes": [
+    {
+     "pid": 115499,
+     "pss_mb": 89.1,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=ba"
+    },
+    {
+     "pid": 115504,
+     "pss_mb": 8.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 115505,
+     "pss_mb": 6.9,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote"
+    },
+    {
+     "pid": 115507,
+     "pss_mb": 4.1,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote"
+    },
+    {
+     "pid": 115522,
+     "pss_mb": 1.5,
+     "cmd": "<path>/builds/01-no-copilot/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=<work>/data/Crashpad --annotation=_companyName=Micro"
+    },
+    {
+     "pid": 115541,
+     "pss_mb": 66.8,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=115522 --enable-crash-reporter=98cd0eaa-e4eb-445a-8"
+    },
+    {
+     "pid": 115544,
+     "pss_mb": 18.4,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-han"
+    },
+    {
+     "pid": 115586,
+     "pss_mb": 255.5,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=renderer --crashpad-handler-pid=115522 --enable-crash-reporter=98cd0eaa-e4eb-445a-8d9b-2192326e5b6e,no_channel --user-data-dir=<work>/da"
+    },
+    {
+     "pid": 115628,
+     "pss_mb": 78.3,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=i"
+    },
+    {
+     "pid": 115642,
+     "pss_mb": 40.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-p"
+    },
+    {
+     "pid": 115644,
+     "pss_mb": 37.4,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-p"
+    },
+    {
+     "pid": 115699,
+     "pss_mb": 104.2,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --max-old-space-size=3072 <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partial"
+    },
+    {
+     "pid": 115700,
+     "pss_mb": 142.9,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --max-old-space-size=3072 <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProject"
+    },
+    {
+     "pid": 115717,
+     "pss_mb": 47.6,
+     "cmd": "<path>/builds/01-no-copilot/code-oss <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /tmp/lyra"
+    },
+    {
+     "pid": 116395,
+     "pss_mb": 30.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss <path>/builds/01-no-copilot/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=11"
+    }
+   ]
+  },
+  {
+   "start_ms": 673,
+   "start_kind": "standard_start",
+   "pss_mb": 921.2,
+   "idle_cpu_percent_of_one_core": 2.53,
+   "process_count": 15,
+   "processes": [
+    {
+     "pid": 120808,
+     "pss_mb": 90.2,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=ba"
+    },
+    {
+     "pid": 120813,
+     "pss_mb": 8.8,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 120814,
+     "pss_mb": 7.0,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote"
+    },
+    {
+     "pid": 120816,
+     "pss_mb": 4.0,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote"
+    },
+    {
+     "pid": 120831,
+     "pss_mb": 1.5,
+     "cmd": "<path>/builds/01-no-copilot/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=<work>/data/Crashpad --annotation=_companyName=Micro"
+    },
+    {
+     "pid": 120850,
+     "pss_mb": 65.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=120831 --enable-crash-reporter=98cd0eaa-e4eb-445a-8"
+    },
+    {
+     "pid": 120852,
+     "pss_mb": 17.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-han"
+    },
+    {
+     "pid": 120896,
+     "pss_mb": 254.0,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=renderer --crashpad-handler-pid=120831 --enable-crash-reporter=98cd0eaa-e4eb-445a-8d9b-2192326e5b6e,no_channel --user-data-dir=<work>/da"
+    },
+    {
+     "pid": 120938,
+     "pss_mb": 78.4,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=i"
+    },
+    {
+     "pid": 120939,
+     "pss_mb": 42.3,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-p"
+    },
+    {
+     "pid": 120948,
+     "pss_mb": 36.3,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-p"
+    },
+    {
+     "pid": 121005,
+     "pss_mb": 101.5,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --max-old-space-size=3072 <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partial"
+    },
+    {
+     "pid": 121006,
+     "pss_mb": 141.2,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --max-old-space-size=3072 <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProject"
+    },
+    {
+     "pid": 121023,
+     "pss_mb": 43.9,
+     "cmd": "<path>/builds/01-no-copilot/code-oss <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /tmp/lyra"
+    },
+    {
+     "pid": 121092,
+     "pss_mb": 28.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss <path>/builds/01-no-copilot/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=12"
+    }
+   ]
+  },
+  {
+   "start_ms": 655,
+   "start_kind": "standard_start",
+   "pss_mb": 916.1,
+   "idle_cpu_percent_of_one_core": 2.97,
+   "process_count": 15,
+   "processes": [
+    {
+     "pid": 121607,
+     "pss_mb": 88.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=ba"
+    },
+    {
+     "pid": 121612,
+     "pss_mb": 8.8,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 121613,
+     "pss_mb": 7.1,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote"
+    },
+    {
+     "pid": 121615,
+     "pss_mb": 4.1,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=zygote"
+    },
+    {
+     "pid": 121630,
+     "pss_mb": 1.5,
+     "cmd": "<path>/builds/01-no-copilot/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=<work>/data/Crashpad --annotation=_companyName=Micro"
+    },
+    {
+     "pid": 121648,
+     "pss_mb": 67.2,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=121630 --enable-crash-reporter=98cd0eaa-e4eb-445a-8"
+    },
+    {
+     "pid": 121652,
+     "pss_mb": 17.6,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-han"
+    },
+    {
+     "pid": 121694,
+     "pss_mb": 249.6,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=renderer --crashpad-handler-pid=121630 --enable-crash-reporter=98cd0eaa-e4eb-445a-8d9b-2192326e5b6e,no_channel --user-data-dir=<work>/da"
+    },
+    {
+     "pid": 121738,
+     "pss_mb": 76.6,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=i"
+    },
+    {
+     "pid": 121739,
+     "pss_mb": 41.1,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-p"
+    },
+    {
+     "pid": 121740,
+     "pss_mb": 37.0,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-p"
+    },
+    {
+     "pid": 121806,
+     "pss_mb": 102.4,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --max-old-space-size=3072 <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partial"
+    },
+    {
+     "pid": 121807,
+     "pss_mb": 140.1,
+     "cmd": "<path>/builds/01-no-copilot/code-oss --max-old-space-size=3072 <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProject"
+    },
+    {
+     "pid": 121824,
+     "pss_mb": 43.7,
+     "cmd": "<path>/builds/01-no-copilot/code-oss <path>/builds/01-no-copilot/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /tmp/lyra"
+    },
+    {
+     "pid": 121891,
+     "pss_mb": 30.6,
+     "cmd": "<path>/builds/01-no-copilot/code-oss <path>/builds/01-no-copilot/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=12"
+    }
+   ]
+  }
+ ]
+}

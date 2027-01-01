@@ -1,0 +1,495 @@
+{
+ "label": "baseline",
+ "app": "baseline",
+ "with_extension": null,
+ "median": {
+  "start_ms": 786,
+  "pss_mb": 1221.3,
+  "idle_cpu_percent_of_one_core": 2.93,
+  "process_count": 17
+ },
+ "min": {
+  "start_ms": 777,
+  "pss_mb": 1214.4,
+  "idle_cpu_percent_of_one_core": 2.87,
+  "process_count": 17
+ },
+ "max": {
+  "start_ms": 805,
+  "pss_mb": 1233.3,
+  "idle_cpu_percent_of_one_core": 3.1,
+  "process_count": 17
+ },
+ "runs": [
+  {
+   "start_ms": 777,
+   "start_kind": "standard_start",
+   "pss_mb": 1221.3,
+   "idle_cpu_percent_of_one_core": 2.93,
+   "process_count": 17,
+   "processes": [
+    {
+     "pid": 106744,
+     "pss_mb": 88.9,
+     "cmd": "<path>/builds/baseline/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=basic -"
+    },
+    {
+     "pid": 106749,
+     "pss_mb": 8.6,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 106750,
+     "pss_mb": 6.9,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote"
+    },
+    {
+     "pid": 106752,
+     "pss_mb": 4.1,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote"
+    },
+    {
+     "pid": 106767,
+     "pss_mb": 1.5,
+     "cmd": "<path>/builds/baseline/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=<work>/data/Crashpad --annotation=_companyName=Microsoft "
+    },
+    {
+     "pid": 106786,
+     "pss_mb": 69.8,
+     "cmd": "<path>/builds/baseline/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=106767 --enable-crash-reporter=1fbc3113-41f5-4cce-9673-c"
+    },
+    {
+     "pid": 106788,
+     "pss_mb": 17.4,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-"
+    },
+    {
+     "pid": 106831,
+     "pss_mb": 271.3,
+     "cmd": "<path>/builds/baseline/code-oss --type=renderer --crashpad-handler-pid=106767 --enable-crash-reporter=1fbc3113-41f5-4cce-9673-cf35e4048ea3,no_channel --user-data-dir=<work>/data --"
+    },
+    {
+     "pid": 106878,
+     "pss_mb": 88.4,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 106901,
+     "pss_mb": 75.1,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=ipv4fi"
+    },
+    {
+     "pid": 106902,
+     "pss_mb": 42.3,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 106903,
+     "pss_mb": 35.8,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 106934,
+     "pss_mb": 190.8,
+     "cmd": "<path>/builds/baseline/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-lo"
+    },
+    {
+     "pid": 107002,
+     "pss_mb": 104.4,
+     "cmd": "<path>/builds/baseline/code-oss --max-old-space-size=3072 <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic -"
+    },
+    {
+     "pid": 107003,
+     "pss_mb": 139.2,
+     "cmd": "<path>/builds/baseline/code-oss --max-old-space-size=3072 <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProject"
+    },
+    {
+     "pid": 107020,
+     "pss_mb": 46.7,
+     "cmd": "<path>/builds/baseline/code-oss <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /tmp/lyra-bench-7rn"
+    },
+    {
+     "pid": 107102,
+     "pss_mb": 30.1,
+     "cmd": "<path>/builds/baseline/code-oss <path>/builds/baseline/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=106901"
+    }
+   ]
+  },
+  {
+   "start_ms": 786,
+   "start_kind": "standard_start",
+   "pss_mb": 1233.3,
+   "idle_cpu_percent_of_one_core": 2.87,
+   "process_count": 17,
+   "processes": [
+    {
+     "pid": 107695,
+     "pss_mb": 90.1,
+     "cmd": "<path>/builds/baseline/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=basic -"
+    },
+    {
+     "pid": 107700,
+     "pss_mb": 8.6,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 107701,
+     "pss_mb": 6.8,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote"
+    },
+    {
+     "pid": 107703,
+     "pss_mb": 4.1,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote"
+    },
+    {
+     "pid": 107718,
+     "pss_mb": 1.6,
+     "cmd": "<path>/builds/baseline/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=<work>/data/Crashpad --annotation=_companyName=Microsoft "
+    },
+    {
+     "pid": 107737,
+     "pss_mb": 67.1,
+     "cmd": "<path>/builds/baseline/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=107718 --enable-crash-reporter=1fbc3113-41f5-4cce-9673-c"
+    },
+    {
+     "pid": 107739,
+     "pss_mb": 17.5,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-"
+    },
+    {
+     "pid": 107781,
+     "pss_mb": 275.9,
+     "cmd": "<path>/builds/baseline/code-oss --type=renderer --crashpad-handler-pid=107718 --enable-crash-reporter=1fbc3113-41f5-4cce-9673-cf35e4048ea3,no_channel --user-data-dir=<work>/data --"
+    },
+    {
+     "pid": 107823,
+     "pss_mb": 85.7,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 107844,
+     "pss_mb": 75.7,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=ipv4fi"
+    },
+    {
+     "pid": 107847,
+     "pss_mb": 42.0,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 107848,
+     "pss_mb": 36.5,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 107872,
+     "pss_mb": 200.8,
+     "cmd": "<path>/builds/baseline/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-lo"
+    },
+    {
+     "pid": 108172,
+     "pss_mb": 103.4,
+     "cmd": "<path>/builds/baseline/code-oss --max-old-space-size=3072 <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic -"
+    },
+    {
+     "pid": 108173,
+     "pss_mb": 142.7,
+     "cmd": "<path>/builds/baseline/code-oss --max-old-space-size=3072 <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProject"
+    },
+    {
+     "pid": 108191,
+     "pss_mb": 45.0,
+     "cmd": "<path>/builds/baseline/code-oss <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /tmp/lyra-bench-7rn"
+    },
+    {
+     "pid": 108276,
+     "pss_mb": 29.8,
+     "cmd": "<path>/builds/baseline/code-oss <path>/builds/baseline/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=107844"
+    }
+   ]
+  },
+  {
+   "start_ms": 787,
+   "start_kind": "standard_start",
+   "pss_mb": 1214.4,
+   "idle_cpu_percent_of_one_core": 3.0,
+   "process_count": 17,
+   "processes": [
+    {
+     "pid": 108767,
+     "pss_mb": 90.2,
+     "cmd": "<path>/builds/baseline/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=basic -"
+    },
+    {
+     "pid": 108772,
+     "pss_mb": 8.6,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 108773,
+     "pss_mb": 6.8,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote"
+    },
+    {
+     "pid": 108775,
+     "pss_mb": 4.0,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote"
+    },
+    {
+     "pid": 108790,
+     "pss_mb": 1.5,
+     "cmd": "<path>/builds/baseline/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=<work>/data/Crashpad --annotation=_companyName=Microsoft "
+    },
+    {
+     "pid": 108809,
+     "pss_mb": 68.1,
+     "cmd": "<path>/builds/baseline/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=108790 --enable-crash-reporter=1fbc3113-41f5-4cce-9673-c"
+    },
+    {
+     "pid": 108811,
+     "pss_mb": 17.3,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-"
+    },
+    {
+     "pid": 108853,
+     "pss_mb": 272.0,
+     "cmd": "<path>/builds/baseline/code-oss --type=renderer --crashpad-handler-pid=108790 --enable-crash-reporter=1fbc3113-41f5-4cce-9673-cf35e4048ea3,no_channel --user-data-dir=<work>/data --"
+    },
+    {
+     "pid": 108895,
+     "pss_mb": 86.9,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 108916,
+     "pss_mb": 76.0,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=ipv4fi"
+    },
+    {
+     "pid": 108918,
+     "pss_mb": 40.9,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 108919,
+     "pss_mb": 36.7,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 108933,
+     "pss_mb": 184.5,
+     "cmd": "<path>/builds/baseline/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-lo"
+    },
+    {
+     "pid": 109015,
+     "pss_mb": 103.6,
+     "cmd": "<path>/builds/baseline/code-oss --max-old-space-size=3072 <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic -"
+    },
+    {
+     "pid": 109016,
+     "pss_mb": 142.6,
+     "cmd": "<path>/builds/baseline/code-oss --max-old-space-size=3072 <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProject"
+    },
+    {
+     "pid": 109033,
+     "pss_mb": 44.9,
+     "cmd": "<path>/builds/baseline/code-oss <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /tmp/lyra-bench-7rn"
+    },
+    {
+     "pid": 109119,
+     "pss_mb": 29.8,
+     "cmd": "<path>/builds/baseline/code-oss <path>/builds/baseline/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=108916"
+    }
+   ]
+  },
+  {
+   "start_ms": 784,
+   "start_kind": "standard_start",
+   "pss_mb": 1222.5,
+   "idle_cpu_percent_of_one_core": 3.1,
+   "process_count": 17,
+   "processes": [
+    {
+     "pid": 109551,
+     "pss_mb": 90.1,
+     "cmd": "<path>/builds/baseline/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=basic -"
+    },
+    {
+     "pid": 109556,
+     "pss_mb": 8.6,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 109557,
+     "pss_mb": 6.7,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote"
+    },
+    {
+     "pid": 109559,
+     "pss_mb": 4.0,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote"
+    },
+    {
+     "pid": 109574,
+     "pss_mb": 1.6,
+     "cmd": "<path>/builds/baseline/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=<work>/data/Crashpad --annotation=_companyName=Microsoft "
+    },
+    {
+     "pid": 109593,
+     "pss_mb": 68.4,
+     "cmd": "<path>/builds/baseline/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=109574 --enable-crash-reporter=1fbc3113-41f5-4cce-9673-c"
+    },
+    {
+     "pid": 109595,
+     "pss_mb": 17.3,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-"
+    },
+    {
+     "pid": 109637,
+     "pss_mb": 270.8,
+     "cmd": "<path>/builds/baseline/code-oss --type=renderer --crashpad-handler-pid=109574 --enable-crash-reporter=1fbc3113-41f5-4cce-9673-cf35e4048ea3,no_channel --user-data-dir=<work>/data --"
+    },
+    {
+     "pid": 109680,
+     "pss_mb": 87.0,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 109700,
+     "pss_mb": 76.5,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=ipv4fi"
+    },
+    {
+     "pid": 109702,
+     "pss_mb": 41.9,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 109703,
+     "pss_mb": 36.5,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=10"
+    },
+    {
+     "pid": 109726,
+     "pss_mb": 193.3,
+     "cmd": "<path>/builds/baseline/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-lo"
+    },
+    {
+     "pid": 109799,
+     "pss_mb": 104.2,
+     "cmd": "<path>/builds/baseline/code-oss --max-old-space-size=3072 <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic -"
+    },
+    {
+     "pid": 109800,
+     "pss_mb": 139.2,
+     "cmd": "<path>/builds/baseline/code-oss --max-old-space-size=3072 <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProject"
+    },
+    {
+     "pid": 109818,
+     "pss_mb": 46.7,
+     "cmd": "<path>/builds/baseline/code-oss <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /tmp/lyra-bench-7rn"
+    },
+    {
+     "pid": 109903,
+     "pss_mb": 29.7,
+     "cmd": "<path>/builds/baseline/code-oss <path>/builds/baseline/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=109700"
+    }
+   ]
+  },
+  {
+   "start_ms": 805,
+   "start_kind": "standard_start",
+   "pss_mb": 1215.9,
+   "idle_cpu_percent_of_one_core": 2.93,
+   "process_count": 17,
+   "processes": [
+    {
+     "pid": 110329,
+     "pss_mb": 88.6,
+     "cmd": "<path>/builds/baseline/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=basic -"
+    },
+    {
+     "pid": 110334,
+     "pss_mb": 8.7,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 110335,
+     "pss_mb": 6.8,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote"
+    },
+    {
+     "pid": 110337,
+     "pss_mb": 4.1,
+     "cmd": "<path>/builds/baseline/code-oss --type=zygote"
+    },
+    {
+     "pid": 110352,
+     "pss_mb": 1.6,
+     "cmd": "<path>/builds/baseline/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=<work>/data/Crashpad --annotation=_companyName=Microsoft "
+    },
+    {
+     "pid": 110372,
+     "pss_mb": 67.6,
+     "cmd": "<path>/builds/baseline/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=110352 --enable-crash-reporter=1fbc3113-41f5-4cce-9673-c"
+    },
+    {
+     "pid": 110374,
+     "pss_mb": 17.4,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-"
+    },
+    {
+     "pid": 110416,
+     "pss_mb": 271.9,
+     "cmd": "<path>/builds/baseline/code-oss --type=renderer --crashpad-handler-pid=110352 --enable-crash-reporter=1fbc3113-41f5-4cce-9673-cf35e4048ea3,no_channel --user-data-dir=<work>/data --"
+    },
+    {
+     "pid": 110459,
+     "pss_mb": 85.9,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=11"
+    },
+    {
+     "pid": 110481,
+     "pss_mb": 76.6,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=ipv4fi"
+    },
+    {
+     "pid": 110483,
+     "pss_mb": 42.4,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=11"
+    },
+    {
+     "pid": 110484,
+     "pss_mb": 36.9,
+     "cmd": "<path>/builds/baseline/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=11"
+    },
+    {
+     "pid": 110519,
+     "pss_mb": 187.1,
+     "cmd": "<path>/builds/baseline/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-lo"
+    },
+    {
+     "pid": 110581,
+     "pss_mb": 106.6,
+     "cmd": "<path>/builds/baseline/code-oss --max-old-space-size=3072 <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic -"
+    },
+    {
+     "pid": 110582,
+     "pss_mb": 140.8,
+     "cmd": "<path>/builds/baseline/code-oss --max-old-space-size=3072 <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProject"
+    },
+    {
+     "pid": 110600,
+     "pss_mb": 44.8,
+     "cmd": "<path>/builds/baseline/code-oss <path>/builds/baseline/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /tmp/lyra-bench-7rn"
+    },
+    {
+     "pid": 110698,
+     "pss_mb": 28.1,
+     "cmd": "<path>/builds/baseline/code-oss <path>/builds/baseline/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=110481"
+    }
+   ]
+  }
+ ]
+}

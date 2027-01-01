@@ -1,0 +1,420 @@
+{
+ "label": "final",
+ "app": "final",
+ "with_extension": null,
+ "median": {
+  "start_ms": 636,
+  "pss_mb": 924.8,
+  "idle_cpu_percent_of_one_core": 2.8,
+  "process_count": 14
+ },
+ "min": {
+  "start_ms": 626,
+  "pss_mb": 920.1,
+  "idle_cpu_percent_of_one_core": 2.6,
+  "process_count": 14
+ },
+ "max": {
+  "start_ms": 654,
+  "pss_mb": 932.3,
+  "idle_cpu_percent_of_one_core": 21.06,
+  "process_count": 14
+ },
+ "runs": [
+  {
+   "start_ms": 626,
+   "start_kind": "standard_start",
+   "pss_mb": 924.1,
+   "idle_cpu_percent_of_one_core": 2.6,
+   "process_count": 14,
+   "processes": [
+    {
+     "pid": 123471,
+     "pss_mb": 88.8,
+     "cmd": "<path>/builds/final/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=basic --di"
+    },
+    {
+     "pid": 123476,
+     "pss_mb": 8.7,
+     "cmd": "<path>/builds/final/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 123477,
+     "pss_mb": 6.9,
+     "cmd": "<path>/builds/final/code-oss --type=zygote"
+    },
+    {
+     "pid": 123479,
+     "pss_mb": 4.0,
+     "cmd": "<path>/builds/final/code-oss --type=zygote"
+    },
+    {
+     "pid": 123511,
+     "pss_mb": 69.2,
+     "cmd": "<path>/builds/final/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f77c0-fbe9-42a2-b54a-e20e929eac42,no_channel --user-dat"
+    },
+    {
+     "pid": 123514,
+     "pss_mb": 17.8,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporte"
+    },
+    {
+     "pid": 123556,
+     "pss_mb": 253.1,
+     "cmd": "<path>/builds/final/code-oss --type=renderer --enable-crash-reporter=eb1f77c0-fbe9-42a2-b54a-e20e929eac42,no_channel --user-data-dir=<work>/data --standard-schemes=vscode-webview,v"
+    },
+    {
+     "pid": 123599,
+     "pss_mb": 76.7,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=ipv4first"
+    },
+    {
+     "pid": 123603,
+     "pss_mb": 42.8,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f"
+    },
+    {
+     "pid": 123612,
+     "pss_mb": 38.6,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f"
+    },
+    {
+     "pid": 123671,
+     "pss_mb": 103.3,
+     "cmd": "<path>/builds/final/code-oss --max-old-space-size=3072 <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic --useIn"
+    },
+    {
+     "pid": 123673,
+     "pss_mb": 139.2,
+     "cmd": "<path>/builds/final/code-oss --max-old-space-size=3072 <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProjectRoot -"
+    },
+    {
+     "pid": 123690,
+     "pss_mb": 46.3,
+     "cmd": "<path>/builds/final/code-oss <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation <work>/"
+    },
+    {
+     "pid": 123755,
+     "pss_mb": 28.7,
+     "cmd": "<path>/builds/final/code-oss <path>/builds/final/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=123599"
+    }
+   ]
+  },
+  {
+   "start_ms": 652,
+   "start_kind": "standard_start",
+   "pss_mb": 920.1,
+   "idle_cpu_percent_of_one_core": 2.77,
+   "process_count": 14,
+   "processes": [
+    {
+     "pid": 124209,
+     "pss_mb": 89.1,
+     "cmd": "<path>/builds/final/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=basic --di"
+    },
+    {
+     "pid": 124214,
+     "pss_mb": 8.9,
+     "cmd": "<path>/builds/final/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 124215,
+     "pss_mb": 7.1,
+     "cmd": "<path>/builds/final/code-oss --type=zygote"
+    },
+    {
+     "pid": 124217,
+     "pss_mb": 4.0,
+     "cmd": "<path>/builds/final/code-oss --type=zygote"
+    },
+    {
+     "pid": 124248,
+     "pss_mb": 68.2,
+     "cmd": "<path>/builds/final/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f77c0-fbe9-42a2-b54a-e20e929eac42,no_channel --user-dat"
+    },
+    {
+     "pid": 124250,
+     "pss_mb": 17.9,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporte"
+    },
+    {
+     "pid": 124293,
+     "pss_mb": 248.1,
+     "cmd": "<path>/builds/final/code-oss --type=renderer --enable-crash-reporter=eb1f77c0-fbe9-42a2-b54a-e20e929eac42,no_channel --user-data-dir=<work>/data --standard-schemes=vscode-webview,v"
+    },
+    {
+     "pid": 124335,
+     "pss_mb": 75.5,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=ipv4first"
+    },
+    {
+     "pid": 124336,
+     "pss_mb": 43.1,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f"
+    },
+    {
+     "pid": 124337,
+     "pss_mb": 37.6,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f"
+    },
+    {
+     "pid": 124402,
+     "pss_mb": 102.8,
+     "cmd": "<path>/builds/final/code-oss --max-old-space-size=3072 <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic --useIn"
+    },
+    {
+     "pid": 124403,
+     "pss_mb": 143.4,
+     "cmd": "<path>/builds/final/code-oss --max-old-space-size=3072 <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProjectRoot -"
+    },
+    {
+     "pid": 124421,
+     "pss_mb": 45.8,
+     "cmd": "<path>/builds/final/code-oss <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation <work>/"
+    },
+    {
+     "pid": 124490,
+     "pss_mb": 28.6,
+     "cmd": "<path>/builds/final/code-oss <path>/builds/final/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=124335"
+    }
+   ]
+  },
+  {
+   "start_ms": 636,
+   "start_kind": "standard_start",
+   "pss_mb": 924.8,
+   "idle_cpu_percent_of_one_core": 2.8,
+   "process_count": 14,
+   "processes": [
+    {
+     "pid": 124989,
+     "pss_mb": 88.0,
+     "cmd": "<path>/builds/final/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=basic --di"
+    },
+    {
+     "pid": 124994,
+     "pss_mb": 8.9,
+     "cmd": "<path>/builds/final/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 124995,
+     "pss_mb": 6.9,
+     "cmd": "<path>/builds/final/code-oss --type=zygote"
+    },
+    {
+     "pid": 124997,
+     "pss_mb": 4.0,
+     "cmd": "<path>/builds/final/code-oss --type=zygote"
+    },
+    {
+     "pid": 125028,
+     "pss_mb": 67.6,
+     "cmd": "<path>/builds/final/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f77c0-fbe9-42a2-b54a-e20e929eac42,no_channel --user-dat"
+    },
+    {
+     "pid": 125031,
+     "pss_mb": 17.9,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporte"
+    },
+    {
+     "pid": 125072,
+     "pss_mb": 255.9,
+     "cmd": "<path>/builds/final/code-oss --type=renderer --enable-crash-reporter=eb1f77c0-fbe9-42a2-b54a-e20e929eac42,no_channel --user-data-dir=<work>/data --standard-schemes=vscode-webview,v"
+    },
+    {
+     "pid": 125115,
+     "pss_mb": 75.5,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=ipv4first"
+    },
+    {
+     "pid": 125124,
+     "pss_mb": 41.7,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f"
+    },
+    {
+     "pid": 125129,
+     "pss_mb": 37.4,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f"
+    },
+    {
+     "pid": 125181,
+     "pss_mb": 105.0,
+     "cmd": "<path>/builds/final/code-oss --max-old-space-size=3072 <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic --useIn"
+    },
+    {
+     "pid": 125182,
+     "pss_mb": 141.9,
+     "cmd": "<path>/builds/final/code-oss --max-old-space-size=3072 <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProjectRoot -"
+    },
+    {
+     "pid": 125199,
+     "pss_mb": 43.7,
+     "cmd": "<path>/builds/final/code-oss <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation <work>/"
+    },
+    {
+     "pid": 125276,
+     "pss_mb": 30.4,
+     "cmd": "<path>/builds/final/code-oss <path>/builds/final/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=125115"
+    }
+   ]
+  },
+  {
+   "start_ms": 635,
+   "start_kind": "standard_start",
+   "pss_mb": 932.3,
+   "idle_cpu_percent_of_one_core": 21.06,
+   "process_count": 14,
+   "processes": [
+    {
+     "pid": 125656,
+     "pss_mb": 88.6,
+     "cmd": "<path>/builds/final/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=basic --di"
+    },
+    {
+     "pid": 125661,
+     "pss_mb": 8.9,
+     "cmd": "<path>/builds/final/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 125662,
+     "pss_mb": 7.1,
+     "cmd": "<path>/builds/final/code-oss --type=zygote"
+    },
+    {
+     "pid": 125664,
+     "pss_mb": 4.0,
+     "cmd": "<path>/builds/final/code-oss --type=zygote"
+    },
+    {
+     "pid": 125696,
+     "pss_mb": 67.9,
+     "cmd": "<path>/builds/final/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f77c0-fbe9-42a2-b54a-e20e929eac42,no_channel --user-dat"
+    },
+    {
+     "pid": 125698,
+     "pss_mb": 18.2,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporte"
+    },
+    {
+     "pid": 125741,
+     "pss_mb": 256.9,
+     "cmd": "<path>/builds/final/code-oss --type=renderer --enable-crash-reporter=eb1f77c0-fbe9-42a2-b54a-e20e929eac42,no_channel --user-data-dir=<work>/data --standard-schemes=vscode-webview,v"
+    },
+    {
+     "pid": 125784,
+     "pss_mb": 76.0,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=ipv4first"
+    },
+    {
+     "pid": 125785,
+     "pss_mb": 43.0,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f"
+    },
+    {
+     "pid": 125786,
+     "pss_mb": 37.5,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f"
+    },
+    {
+     "pid": 125895,
+     "pss_mb": 104.9,
+     "cmd": "<path>/builds/final/code-oss --max-old-space-size=3072 <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic --useIn"
+    },
+    {
+     "pid": 125900,
+     "pss_mb": 143.6,
+     "cmd": "<path>/builds/final/code-oss --max-old-space-size=3072 <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProjectRoot -"
+    },
+    {
+     "pid": 125985,
+     "pss_mb": 45.4,
+     "cmd": "<path>/builds/final/code-oss <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation <work>/"
+    },
+    {
+     "pid": 126049,
+     "pss_mb": 30.3,
+     "cmd": "<path>/builds/final/code-oss <path>/builds/final/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=125784"
+    }
+   ]
+  },
+  {
+   "start_ms": 654,
+   "start_kind": "standard_start",
+   "pss_mb": 927.2,
+   "idle_cpu_percent_of_one_core": 2.87,
+   "process_count": 14,
+   "processes": [
+    {
+     "pid": 127086,
+     "pss_mb": 88.2,
+     "cmd": "<path>/builds/final/code-oss --user-data-dir=<work>/data --extensions-dir=<work>/ext --shared-data-dir=<work>/shared --password-store=basic --di"
+    },
+    {
+     "pid": 127091,
+     "pss_mb": 8.8,
+     "cmd": "<path>/builds/final/code-oss --type=zygote --no-zygote-sandbox"
+    },
+    {
+     "pid": 127092,
+     "pss_mb": 7.2,
+     "cmd": "<path>/builds/final/code-oss --type=zygote"
+    },
+    {
+     "pid": 127094,
+     "pss_mb": 4.1,
+     "cmd": "<path>/builds/final/code-oss --type=zygote"
+    },
+    {
+     "pid": 127125,
+     "pss_mb": 66.7,
+     "cmd": "<path>/builds/final/code-oss --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f77c0-fbe9-42a2-b54a-e20e929eac42,no_channel --user-dat"
+    },
+    {
+     "pid": 127128,
+     "pss_mb": 17.9,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporte"
+    },
+    {
+     "pid": 127172,
+     "pss_mb": 258.2,
+     "cmd": "<path>/builds/final/code-oss --type=renderer --enable-crash-reporter=eb1f77c0-fbe9-42a2-b54a-e20e929eac42,no_channel --user-data-dir=<work>/data --standard-schemes=vscode-webview,v"
+    },
+    {
+     "pid": 127214,
+     "pss_mb": 77.0,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=ipv4first"
+    },
+    {
+     "pid": 127215,
+     "pss_mb": 42.1,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f"
+    },
+    {
+     "pid": 127216,
+     "pss_mb": 37.4,
+     "cmd": "<path>/builds/final/code-oss --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --enable-crash-reporter=eb1f"
+    },
+    {
+     "pid": 127282,
+     "pss_mb": 107.3,
+     "cmd": "<path>/builds/final/code-oss --max-old-space-size=3072 <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic --useIn"
+    },
+    {
+     "pid": 127283,
+     "pss_mb": 137.8,
+     "cmd": "<path>/builds/final/code-oss --max-old-space-size=3072 <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProjectRoot -"
+    },
+    {
+     "pid": 127304,
+     "pss_mb": 45.3,
+     "cmd": "<path>/builds/final/code-oss <path>/builds/final/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation <work>/"
+    },
+    {
+     "pid": 127369,
+     "pss_mb": 29.2,
+     "cmd": "<path>/builds/final/code-oss <path>/builds/final/resources/app/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=127214"
+    }
+   ]
+  }
+ ]
+}

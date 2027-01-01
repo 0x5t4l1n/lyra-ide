@@ -1,0 +1,312 @@
+Name the app Lyra. Interface text is renamed in two build steps, not string by string.
+Internal names that extensions rely on, such as the vscode API, stay.
+
+diff --git a/build/gulpfile.vscode.linux.ts b/build/gulpfile.vscode.linux.ts
+index b7c44e3..b54f327 100644
+--- a/build/gulpfile.vscode.linux.ts
++++ b/build/gulpfile.vscode.linux.ts
+@@ -74,6 +74,9 @@ function prepareDebPackage(arch: string) {
+ 		const icon = gulp.src('resources/linux/code.png', { base: '.' })
+ 			.pipe(rename('usr/share/pixmaps/' + product.linuxIconName + '.png'));
+ 
++		const icons = gulp.src('resources/linux/icons/**', { base: 'resources/linux' })
++			.pipe(rename(p => { p.dirname = 'usr/share/' + p.dirname; }));
++
+ 		const bash_completion = gulp.src('resources/completions/bash/code')
+ 			.pipe(replace('@@APPNAME@@', product.applicationName))
+ 			.pipe(rename('usr/share/bash-completion/completions/' + product.applicationName));
+@@ -128,7 +131,7 @@ function prepareDebPackage(arch: string) {
+ 			.pipe(replace('@@NAME@@', product.applicationName))
+ 			.pipe(rename('DEBIAN/templates'));
+ 
+-		const all = merge(control, templates, postinst, postrm, prerm, desktops, appdata, workspaceMime, icon, bash_completion, zsh_completion, code);
++		const all = merge(control, templates, postinst, postrm, prerm, desktops, appdata, workspaceMime, icon, icons, bash_completion, zsh_completion, code);
+ 
+ 		return all.pipe(vfs.dest(destination));
+ 	};
+@@ -196,6 +199,9 @@ function prepareRpmPackage(arch: string) {
+ 		const icon = gulp.src('resources/linux/code.png', { base: '.' })
+ 			.pipe(rename('BUILD/usr/share/pixmaps/' + product.linuxIconName + '.png'));
+ 
++		const icons = gulp.src('resources/linux/icons/**', { base: 'resources/linux' })
++			.pipe(rename(p => { p.dirname = 'BUILD/usr/share/' + p.dirname; }));
++
+ 		const bash_completion = gulp.src('resources/completions/bash/code')
+ 			.pipe(replace('@@APPNAME@@', product.applicationName))
+ 			.pipe(rename('BUILD/usr/share/bash-completion/completions/' + product.applicationName));
+@@ -227,7 +233,7 @@ function prepareRpmPackage(arch: string) {
+ 		const specIcon = gulp.src('resources/linux/rpm/code.xpm', { base: '.' })
+ 			.pipe(rename('SOURCES/' + product.applicationName + '.xpm'));
+ 
+-		const all = merge(code, desktops, appdata, workspaceMime, icon, bash_completion, zsh_completion, spec, specIcon);
++		const all = merge(code, desktops, appdata, workspaceMime, icon, icons, bash_completion, zsh_completion, spec, specIcon);
+ 
+ 		return all.pipe(vfs.dest(getRpmBuildPath(rpmArch)));
+ 	};
+diff --git a/build/lib/extensions.ts b/build/lib/extensions.ts
+index 6f5b861..451d807 100644
+--- a/build/lib/extensions.ts
++++ b/build/lib/extensions.ts
+@@ -43,6 +43,9 @@ function minifyExtensionResources(input: Stream, patterns: string[] = ['**/*.jso
+ 				// file parsed OK => just stringify to drop whitespace and comments
+ 				f.contents = Buffer.from(JSON.stringify(value));
+ 			}
++			if (f.basename === 'package.nls.json') {
++				f.contents = Buffer.from(f.contents!.toString('utf8').replace(/Visual Studio Code|VS Code(?! Speech)|Code - OSS/g, 'Lyra')); // Lyra: name shown in the interface
++			}
+ 			return f;
+ 		}))
+ 		.pipe(jsonFilter.restore);
+diff --git a/build/next/nls-plugin.ts b/build/next/nls-plugin.ts
+index b74149d..0e7d692 100644
+--- a/build/next/nls-plugin.ts
++++ b/build/next/nls-plugin.ts
+@@ -96,7 +96,7 @@ export async function finalizeNLS(
+ 	const moduleToMessages: Map<string, string[]> = new Map();
+ 
+ 	for (const entry of sortedEntries) {
+-		allMessages.push(entry.message);
++		allMessages.push(entry.message.replace(/Visual Studio Code|VS Code(?! Speech)|Code - OSS/g, 'Lyra')); // Lyra: name shown in the interface
+ 
+ 		if (!moduleToKeys.has(entry.moduleId)) {
+ 			moduleToKeys.set(entry.moduleId, []);
+diff --git a/product.json b/product.json
+index 86d7917..b254fc4 100644
+--- a/product.json
++++ b/product.json
+@@ -1,9 +1,9 @@
+ {
+-	"nameShort": "Code - OSS",
+-	"nameLong": "Code - OSS",
+-	"applicationName": "code-oss",
+-	"dataFolderName": ".vscode-oss",
+-	"sharedDataFolderName": ".vscode-oss-shared",
++	"nameShort": "Lyra",
++	"nameLong": "Lyra",
++	"applicationName": "lyra-ide",
++	"dataFolderName": ".lyra-ide",
++	"sharedDataFolderName": ".lyra-ide-shared",
+ 	"win32MutexName": "vscodeoss",
+ 	"licenseName": "MIT",
+ 	"licenseUrl": "https://github.com/microsoft/vscode/blob/main/LICENSE.txt",
+@@ -11,9 +11,9 @@
+ 	"serverGreeting": [],
+ 	"serverLicense": [],
+ 	"serverLicensePrompt": "",
+-	"serverApplicationName": "code-server-oss",
+-	"serverDataFolderName": ".vscode-server-oss",
+-	"tunnelApplicationName": "code-tunnel-oss",
++	"serverApplicationName": "lyra-ide-server",
++	"serverDataFolderName": ".lyra-ide-server",
++	"tunnelApplicationName": "lyra-ide-tunnel",
+ 	"win32DirName": "Microsoft Code OSS",
+ 	"win32NameVersion": "Microsoft Code OSS",
+ 	"win32RegValueName": "CodeOSS",
+@@ -28,12 +28,12 @@
+ 	"darwinBundleIdentifier": "com.visualstudio.code.oss",
+ 	"darwinProfileUUID": "47827DD9-4734-49A0-AF80-7E19B11495CC",
+ 	"darwinProfilePayloadUUID": "CF808BE7-53F3-46C6-A7E2-7EDB98A5E959",
+-	"linuxDesktopName": "com.visualstudio.CodeOSS",
+-	"linuxIconName": "code-oss",
++	"linuxDesktopName": "lyra-ide",
++	"linuxIconName": "lyra-ide",
+ 	"licenseFileName": "LICENSE.txt",
+ 	"nodejsArtifactFeed": "",
+ 	"electronArtifactFeed": "",
+-	"urlProtocol": "code-oss",
++	"urlProtocol": "lyra-ide",
+ 	"agentsTelemetryAppName": "agents",
+ 	"webviewContentExternalBaseUrlTemplate": "https://{{uuid}}.vscode-cdn.net/insider/ef65ac1ba57f57f2a3961bfe94aa20481caca4c6/out/vs/workbench/contrib/webview/browser/pre/",
+ 	"extensionsGallery": {
+diff --git a/resources/linux/code-url-handler.desktop b/resources/linux/code-url-handler.desktop
+index 7106e0e..c6097f2 100644
+--- a/resources/linux/code-url-handler.desktop
++++ b/resources/linux/code-url-handler.desktop
+@@ -1,6 +1,6 @@
+ [Desktop Entry]
+ Name=@@NAME_LONG@@ - URL Handler
+-Comment=Code Editing. Redefined.
++Comment=A light code editor
+ GenericName=Text Editor
+ Exec=@@EXEC@@ --open-url %U
+ Icon=@@ICON@@
+@@ -9,4 +9,4 @@ NoDisplay=true
+ StartupNotify=true
+ Categories=Utility;TextEditor;Development;IDE;
+ MimeType=x-scheme-handler/@@URLPROTOCOL@@;
+-Keywords=vscode;
++Keywords=lyra;editor;
+diff --git a/resources/linux/code.appdata.xml b/resources/linux/code.appdata.xml
+index ab9df8c..7b93706 100644
+--- a/resources/linux/code.appdata.xml
++++ b/resources/linux/code.appdata.xml
+@@ -4,15 +4,8 @@
+ 	<metadata_license>@@LICENSE@@</metadata_license>
+ 	<project_license>@@LICENSE@@</project_license>
+ 	<name>@@NAME_LONG@@</name>
+-	<url type="homepage">https://code.visualstudio.com</url>
+-	<summary>Visual Studio Code. Code editing. Redefined.</summary>
++	<summary>A light code editor</summary>
+ 	<description>
+-		<p>Visual Studio Code is a new choice of tool that combines the simplicity of a code editor with what developers need for the core edit-build-debug cycle. See https://code.visualstudio.com/docs/setup/linux for installation instructions and FAQ.</p>
++		<p>A light code editor. Built on Code - OSS by Microsoft, MIT License. Not affiliated with Microsoft.</p>
+ 	</description>
+-	<screenshots>
+-		<screenshot type="default">
+-			<image>https://code.visualstudio.com/home/home-screenshot-linux-lg.png</image>
+-			<caption>Editing TypeScript and searching for extensions</caption>
+-		</screenshot>
+-	</screenshots>
+ </component>
+diff --git a/resources/linux/code.desktop b/resources/linux/code.desktop
+index 50da5ae..5e526c1 100755
+--- a/resources/linux/code.desktop
++++ b/resources/linux/code.desktop
+@@ -1,6 +1,6 @@
+ [Desktop Entry]
+ Name=@@NAME_LONG@@
+-Comment=Code Editing. Redefined.
++Comment=A light code editor
+ GenericName=Text Editor
+ Exec=@@EXEC@@ %F
+ Icon=@@ICON@@
+@@ -10,7 +10,7 @@ StartupWMClass=@@DESKTOP_NAME@@
+ Categories=TextEditor;Development;IDE;
+ MimeType=application/x-@@NAME@@-workspace;
+ Actions=new-empty-window;
+-Keywords=vscode;
++Keywords=lyra;editor;
+ 
+ [Desktop Action new-empty-window]
+ Name=New Empty Window
+diff --git a/resources/linux/debian/control.template b/resources/linux/debian/control.template
+index 1a5981b..73d2564 100644
+--- a/resources/linux/debian/control.template
++++ b/resources/linux/debian/control.template
+@@ -5,14 +5,8 @@ Depends: @@DEPENDS@@
+ Recommends: @@RECOMMENDS@@
+ Priority: optional
+ Architecture: @@ARCHITECTURE@@
+-Maintainer: Microsoft Corporation <vscode-linux@microsoft.com>
+-Homepage: https://code.visualstudio.com/
++Maintainer: Lyra
+ Installed-Size: @@INSTALLEDSIZE@@
+-Provides: visual-studio-@@NAME@@
+-Conflicts: visual-studio-@@NAME@@
+-Replaces: visual-studio-@@NAME@@
+-Description: Code editing. Redefined.
+- Visual Studio Code is a new choice of tool that combines the simplicity of
+- a code editor with what developers need for the core edit-build-debug cycle.
+- See https://code.visualstudio.com/docs/setup/linux for installation
+- instructions and FAQ.
++Description: A light code editor
++ Built on Code - OSS by Microsoft, MIT License.
++ Not affiliated with Microsoft.
+diff --git a/resources/linux/rpm/code.spec.template b/resources/linux/rpm/code.spec.template
+index e98de79..11e4ce2 100644
+--- a/resources/linux/rpm/code.spec.template
++++ b/resources/linux/rpm/code.spec.template
+@@ -1,12 +1,10 @@
+ Name:     @@NAME@@
+ Version:  @@VERSION@@
+ Release:  @@RELEASE@@.el8
+-Summary:  Code editing. Redefined.
++Summary:  A light code editor
+ Group:    Development/Tools
+-Vendor:   Microsoft Corporation
+-Packager: Visual Studio Code Team <vscode-linux@microsoft.com>
++Vendor:   Lyra
+ License:  @@LICENSE@@
+-URL:      https://code.visualstudio.com/
+ Icon:     @@NAME@@.xpm
+ Requires: @@DEPENDENCIES@@
+ Recommends: @@RECOMMENDS@@
+@@ -18,7 +16,7 @@ AutoReq:  0
+ %global __brp_strip_comment_note %{nil}
+ 
+ %description
+-Visual Studio Code is a new choice of tool that combines the simplicity of a code editor with what developers need for the core edit-build-debug cycle. See https://code.visualstudio.com/docs/setup/linux for installation instructions and FAQ.
++A light code editor. Built on Code - OSS by Microsoft, MIT License. Not affiliated with Microsoft.
+ 
+ # Don't generate build_id links to prevent conflicts when installing multiple
+ # versions of VS Code alongside each other (e.g. `code` and `code-insiders`)
+@@ -45,6 +43,7 @@ cp -r usr/share/applications/@@DESKTOP_NAME@@.UrlHandler.desktop %{buildroot}%{_
+ cp -r usr/share/appdata/@@DESKTOP_NAME@@.appdata.xml %{buildroot}%{_datadir}/appdata
+ cp -r usr/share/mime/packages/%{name}-workspace.xml %{buildroot}%{_datadir}/mime/packages/%{name}-workspace.xml
+ cp -r usr/share/pixmaps/@@ICON@@.png %{buildroot}%{_datadir}/pixmaps
++cp -r usr/share/icons %{buildroot}%{_datadir}
+ # Shell completions
+ cp usr/share/bash-completion/completions/%{name} %{buildroot}%{_datadir}/bash-completion/completions/%{name}
+ cp usr/share/zsh/site-functions/_%{name} %{buildroot}%{_datadir}/zsh/site-functions/_%{name}
+@@ -94,5 +93,6 @@ update-mime-database %{_datadir}/mime &> /dev/null || :
+ %{_datadir}/appdata/@@DESKTOP_NAME@@.appdata.xml
+ %{_datadir}/mime/packages/%{name}-workspace.xml
+ %{_datadir}/pixmaps/@@ICON@@.png
++%{_datadir}/icons/hicolor/*/apps/@@ICON@@.*
+ %{_datadir}/bash-completion/completions/%{name}
+ %{_datadir}/zsh/site-functions/_%{name}
+diff --git a/src/mainImpl.ts b/src/mainImpl.ts
+index aad3e1c..21b7e5d 100644
+--- a/src/mainImpl.ts
++++ b/src/mainImpl.ts
+@@ -69,10 +69,12 @@ perf.mark('code/didGetUserDataPath');
+ 
+ if (process.platform === 'linux') {
+ 	const snapName = process.env['SNAP_INSTANCE_NAME'];
+-	const installedDesktopName = product.linuxDesktopName && `/usr/share/applications/${product.linuxDesktopName}.desktop`;
++	// Lyra: also look for a menu entry installed for this user only, so the dock shows the right icon
++	const isInstalled = ['/usr/share', process.env['XDG_DATA_HOME'] || path.join(app.getPath('home'), '.local/share')]
++		.some(dir => fs.existsSync(path.join(dir, 'applications', `${product.linuxDesktopName}.desktop`)));
+ 	if (snapName) {
+ 		app.setDesktopName(`${snapName}_${product.applicationName}.desktop`);
+-	} else if (installedDesktopName && fs.existsSync(installedDesktopName)) {
++	} else if (product.linuxDesktopName && isInstalled) {
+ 		app.setDesktopName(`${product.linuxDesktopName}.desktop`);
+ 	}
+ }
+@@ -448,16 +450,16 @@ function createDefaultArgvConfigSync(argvConfigPath: string): void {
+ 
+ 		// Default argv content
+ 		const defaultArgvConfigContent = [
+-			'// This configuration file allows you to pass permanent command line arguments to VS Code.',
++			'// This configuration file allows you to pass permanent command line arguments to Lyra.',
+ 			'// Only a subset of arguments is currently supported to reduce the likelihood of breaking',
+ 			'// the installation.',
+ 			'//',
+ 			'// PLEASE DO NOT CHANGE WITHOUT UNDERSTANDING THE IMPACT',
+ 			'//',
+-			'// NOTE: Changing this file requires a restart of VS Code.',
++			'// NOTE: Changing this file requires a restart of Lyra.',
+ 			'{',
+ 			'	// Use software rendering instead of hardware accelerated rendering.',
+-			'	// This can help in cases where you see rendering issues in VS Code.',
++			'	// This can help in cases where you see rendering issues in Lyra.',
+ 			'	// "disable-hardware-acceleration": true',
+ 			'}'
+ 		];
+diff --git a/src/vs/platform/dialogs/electron-browser/dialog.ts b/src/vs/platform/dialogs/electron-browser/dialog.ts
+index c53a0e6..f044178 100644
+--- a/src/vs/platform/dialogs/electron-browser/dialog.ts
++++ b/src/vs/platform/dialogs/electron-browser/dialog.ts
+@@ -47,7 +47,7 @@ export function createNativeAboutDialogDetails(productService: IProductService,
+ 
+ 	return {
+ 		title: productService.nameLong,
+-		details: details,
++		details: details + '\n\nBuilt on Code - OSS by Microsoft, MIT License.\nNot affiliated with Microsoft.',
+ 		detailsToCopy: detailsToCopy
+ 	};
+ }
+diff --git a/src/vs/workbench/browser/parts/dialogs/dialog.ts b/src/vs/workbench/browser/parts/dialogs/dialog.ts
+index d45f6d7..e8ea914 100644
+--- a/src/vs/workbench/browser/parts/dialogs/dialog.ts
++++ b/src/vs/workbench/browser/parts/dialogs/dialog.ts
+@@ -68,7 +68,7 @@ export function createBrowserAboutDialogDetails(productService: IProductService)
+ 
+ 	return {
+ 		title: productService.nameLong,
+-		details: details,
++		details: details + '\n\nBuilt on Code - OSS by Microsoft, MIT License.\nNot affiliated with Microsoft.',
+ 		detailsToCopy: detailsToCopy
+ 	};
+ }

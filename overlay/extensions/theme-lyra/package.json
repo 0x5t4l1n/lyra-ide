@@ -1,0 +1,25 @@
+{
+  "name": "theme-lyra",
+  "displayName": "Lyra Themes and Defaults",
+  "description": "The Lyra Dark and Lyra Light themes, and Lyra's default layout settings.",
+  "categories": ["Themes"],
+  "version": "1.0.0",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": { "vscode": "*" },
+  "contributes": {
+    "themes": [
+      { "id": "Lyra Dark", "label": "Lyra Dark", "uiTheme": "vs-dark", "path": "./themes/lyra-dark.json" },
+      { "id": "Lyra Light", "label": "Lyra Light", "uiTheme": "vs", "path": "./themes/lyra-light.json" }
+    ],
+    "configurationDefaults": {
+      "editor.minimap.enabled": false,
+      "window.commandCenter": false,
+      "workbench.navigationControl.enabled": false,
+      "workbench.experimental.modernUI": false,
+      "workbench.shadows": false,
+      "workbench.secondarySideBar.showLabels": false,
+      "claudeCode.preferredLocation": "sidebar"
+    }
+  }
+}

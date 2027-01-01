@@ -1,0 +1,37 @@
+Leave out built-in extensions that are not wanted. PHP syntax colors stay.
+
+diff --git a/build/lib/extensions.ts b/build/lib/extensions.ts
+index 9879680..6f5b861 100644
+--- a/build/lib/extensions.ts
++++ b/build/lib/extensions.ts
+@@ -360,6 +360,16 @@ const nativeExtensions = [
+ 
+ const excludedExtensions = [
+ 	'copilot',
++	'extension-editing',
++	'grunt',
++	'gulp',
++	'ipynb',
++	'jake',
++	'mermaid-markdown-features',
++	'microsoft-authentication',
++	'notebook-renderers',
++	'php-language-features',
++	'tunnel-forwarding',
+ 	'vscode-api-tests',
+ 	'vscode-colorize-tests',
+ 	'vscode-colorize-perf-tests',
+@@ -730,13 +740,10 @@ export async function esbuildExtensions(taskName: string, isWatch: boolean, scri
+ 
+ // Additional projects to run esbuild on. These typically build code for webviews
+ const esbuildMediaScripts: { script: string; tsconfig: string }[] = [
+-	{ script: 'ipynb/esbuild.notebook.mts', tsconfig: 'ipynb/notebook-src/tsconfig.json' },
+ 	{ script: 'markdown-language-features/esbuild.notebook.mts', tsconfig: 'markdown-language-features/notebook/tsconfig.json' },
+ 	{ script: 'markdown-language-features/esbuild.webview.mts', tsconfig: 'markdown-language-features/preview-src/tsconfig.json' },
+ 	{ script: 'markdown-language-features/esbuild.markdownEditor.mts', tsconfig: 'markdown-language-features/markdown-editor-src/tsconfig.json' },
+ 	{ script: 'markdown-math/esbuild.notebook.mts', tsconfig: 'markdown-math/notebook/tsconfig.json' },
+-	{ script: 'mermaid-markdown-features/esbuild.webview.mts', tsconfig: 'mermaid-markdown-features/preview-src/tsconfig.json' },
+-	{ script: 'notebook-renderers/esbuild.notebook.mts', tsconfig: 'notebook-renderers/tsconfig.json' },
+ 	{ script: 'pdf-preview/esbuild.webview.mts', tsconfig: 'pdf-preview/preview-src/tsconfig.json' },
+ 	{ script: 'simple-browser/esbuild.webview.mts', tsconfig: 'simple-browser/preview-src/tsconfig.json' },
+ ];

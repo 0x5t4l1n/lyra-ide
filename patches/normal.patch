@@ -1,0 +1,47 @@
+The NORMAL version: put back notebooks, Mermaid diagrams, PHP support and automatic
+type downloads for JavaScript. Applied after the numbered patches with: apply.sh --normal
+
+diff --git a/build/lib/extensions.ts b/build/lib/extensions.ts
+index 451d807..c289940 100644
+--- a/build/lib/extensions.ts
++++ b/build/lib/extensions.ts
+@@ -366,12 +366,8 @@ const excludedExtensions = [
+ 	'extension-editing',
+ 	'grunt',
+ 	'gulp',
+-	'ipynb',
+ 	'jake',
+-	'mermaid-markdown-features',
+ 	'microsoft-authentication',
+-	'notebook-renderers',
+-	'php-language-features',
+ 	'tunnel-forwarding',
+ 	'vscode-api-tests',
+ 	'vscode-colorize-tests',
+@@ -743,10 +739,13 @@ export async function esbuildExtensions(taskName: string, isWatch: boolean, scri
+ 
+ // Additional projects to run esbuild on. These typically build code for webviews
+ const esbuildMediaScripts: { script: string; tsconfig: string }[] = [
++	{ script: 'ipynb/esbuild.notebook.mts', tsconfig: 'ipynb/notebook-src/tsconfig.json' },
+ 	{ script: 'markdown-language-features/esbuild.notebook.mts', tsconfig: 'markdown-language-features/notebook/tsconfig.json' },
+ 	{ script: 'markdown-language-features/esbuild.webview.mts', tsconfig: 'markdown-language-features/preview-src/tsconfig.json' },
+ 	{ script: 'markdown-language-features/esbuild.markdownEditor.mts', tsconfig: 'markdown-language-features/markdown-editor-src/tsconfig.json' },
+ 	{ script: 'markdown-math/esbuild.notebook.mts', tsconfig: 'markdown-math/notebook/tsconfig.json' },
++	{ script: 'mermaid-markdown-features/esbuild.webview.mts', tsconfig: 'mermaid-markdown-features/preview-src/tsconfig.json' },
++	{ script: 'notebook-renderers/esbuild.notebook.mts', tsconfig: 'notebook-renderers/tsconfig.json' },
+ 	{ script: 'pdf-preview/esbuild.webview.mts', tsconfig: 'pdf-preview/preview-src/tsconfig.json' },
+ 	{ script: 'simple-browser/esbuild.webview.mts', tsconfig: 'simple-browser/preview-src/tsconfig.json' },
+ ];
+diff --git a/extensions/typescript-language-features/package.json b/extensions/typescript-language-features/package.json
+index 8e4af88..2d948c9 100644
+--- a/extensions/typescript-language-features/package.json
++++ b/extensions/typescript-language-features/package.json
+@@ -2395,7 +2395,7 @@
+           },
+           "js/ts.tsserver.automaticTypeAcquisition.enabled": {
+             "type": "boolean",
+-            "default": false,
++            "default": true,
+             "markdownDescription": "%configuration.automaticTypeAcquisition.enabled%",
+             "scope": "window",
+             "keywords": [
