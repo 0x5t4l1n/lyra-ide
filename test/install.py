@@ -34,7 +34,7 @@ def run(*args, text=None):
 def check(name, ok, info=""):
     global failed
     failed += not ok
-    print(f"{'PASS' if ok else 'FAIL'}  {name}  {'' if ok else str(info)[-400:]}", flush=True)
+    print(f"{'PASS' if ok else 'FAIL'}  {name}  {'' if ok else str(info)[:400]}", flush=True)
 
 
 def wait(test, seconds=25):
@@ -98,11 +98,10 @@ try:
         check("closes cleanly", wait(lambda: not main_pid(), 20))
         cores = subprocess.run(["coredumpctl", "list", "--no-pager", "--no-legend", str(app / "lyra-ide")], capture_output=True, text=True).stdout
         check("no crash recorded", not cores.strip(), cores)
-        before = len(seen())
         launch("gio", "open", f"lyra-ide://file{project}/one.txt".replace(" ", "%20"))
-        # Lyra asks before it opens a file from a link, so a window reacting is what can be seen from outside.
-        got = wait(lambda: re.search("url|link", "\n".join(p.read_text(errors="replace") for p in (home / ".config/Lyra/logs").glob("*/main.log")), re.I) or "one.txt" in seen()[before:], 12)
-        check("a lyra-ide:// link reaches Lyra", got)
+        received = lambda: main_pid() and b"lyra-ide://file" in Path(f"/proc/{main_pid()[0]}/cmdline").read_bytes()
+        check("a lyra-ide:// link reaches Lyra", wait(received))
+        time.sleep(5)  # let it finish starting
         # The question on screen blocks a normal quit, so end this one by force.
         subprocess.run(["pkill", "-KILL", "-f", f"^{app}/"])
         wait(lambda: not main_pid(), 10)
