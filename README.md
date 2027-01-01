@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This project is archived and not maintained. Use it at your own risk.** There will be no updates, security fixes or support.
+
 <p align="center"><img src="branding/logo.svg" width="112" alt="Lyra logo"></p>
 
 <h1 align="center">Lyra</h1>
